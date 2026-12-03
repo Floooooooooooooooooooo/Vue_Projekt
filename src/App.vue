@@ -12,11 +12,6 @@ import { RouterLink, RouterView } from 'vue-router'
           <small>Sammeln · Diskutieren · Bewerten</small>
         </span>
       </RouterLink>
-
-      <nav aria-label="Hauptnavigation">
-        <RouterLink to="/">Werkstatt</RouterLink>
-        <RouterLink to="/about">Über die App</RouterLink>
-      </nav>
     </header>
 
     <RouterView />

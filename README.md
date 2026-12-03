@@ -34,8 +34,7 @@ src/
 │   └── IdeaComments.vue     # Kommentare (Props: comments · Event: update)
 ├── router/index.js
 └── views/
-    ├── HomeView.vue         # Parent: koordiniert Liste und Detailansicht
-    └── AboutView.vue
+    └── HomeView.vue         # Parent: koordiniert Liste und Detailansicht
 supabase/
 └── schema.sql               # Tabellen, Zugriffsregeln, Realtime, Beispieldaten
 ```

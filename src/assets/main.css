@@ -34,21 +34,6 @@
 .brand strong, .brand small { display: block; }
 .brand strong { font-size: 17px; }
 .brand small { color: var(--muted); font-family: 'DM Sans', sans-serif; font-size: 11px; }
-.app-header nav { display: flex; gap: 8px; }
-
-.app-header nav a {
-  padding: 9px 14px;
-  color: var(--muted);
-  border-radius: 10px;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.app-header nav a:hover,
-.app-header nav a.router-link-exact-active {
-  color: var(--green);
-  background: var(--green-soft);
-}
 
 .workspace {
   display: grid;
@@ -288,23 +273,6 @@ h1, h2 { margin-bottom: 0; letter-spacing: -0.04em; line-height: 1.15; }
 .notice--error { color: #8a3025; background: #f9e4df; border-radius: 12px; }
 .notice button { margin-left: 8px; padding: 6px 10px; }
 
-.about-page {
-  max-width: 1000px;
-  margin: 4vh auto 0;
-  padding: clamp(30px, 6vw, 80px);
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 24px;
-  box-shadow: var(--shadow);
-}
-
-.about-page > h1 { max-width: 700px; font-size: clamp(36px, 6vw, 68px); }
-.about-page .intro { max-width: 700px; margin: 24px 0 50px; color: var(--muted); font-size: 18px; }
-.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-bottom: 42px; }
-.feature-grid article { padding: 22px; background: #f2f0e9; border-radius: 15px; }
-.feature-grid article > span { color: var(--orange); font-weight: 700; }
-.feature-grid h2 { margin: 12px 0 8px; font-size: 18px; }
-.feature-grid p { margin: 0; color: var(--muted); font-size: 14px; }
 .back-link { color: var(--green); font-weight: 700; }
 
 @media (max-width: 850px) {
@@ -312,15 +280,12 @@ h1, h2 { margin-bottom: 0; letter-spacing: -0.04em; line-height: 1.15; }
   .workspace { grid-template-columns: 1fr; }
   .master-panel { border-right: 0; border-bottom: 1px solid var(--line); }
   .idea-list { max-height: 430px; }
-  .feature-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 560px) {
   .app-shell { padding: 0 10px 16px; }
   .app-header { align-items: flex-start; padding: 14px 5px; }
   .brand small { display: none; }
-  .app-header nav { flex-direction: column; gap: 0; }
-  .app-header nav a { padding: 5px 9px; }
   .workspace { border-radius: 17px; }
   .master-panel, .detail-panel { padding: 23px 18px; }
   .add-form { align-items: stretch; flex-direction: column; }
