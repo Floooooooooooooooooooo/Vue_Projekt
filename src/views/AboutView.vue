@@ -9,7 +9,8 @@ import { RouterLink } from 'vue-router'
     <p class="intro">
       Ein Ideenpool zum gemeinsamen Brainstormen: Ideen sammeln, mit Tags versehen,
       Argumente dafür und dagegen festhalten, diskutieren und per Stimme bewerten.
-      Alle Eingaben werden direkt übernommen und lokal im Browser gespeichert.
+      Alle Eingaben werden direkt in einer gemeinsamen Datenbank (Supabase) gespeichert –
+      Änderungen anderer erscheinen live, ohne Neuladen.
     </p>
 
     <div class="feature-grid">
@@ -25,8 +26,8 @@ import { RouterLink } from 'vue-router'
       </article>
       <article>
         <span>03</span>
-        <h2>Fetch &amp; Router</h2>
-        <p>Startdaten kommen aus JSON; jede gewählte Idee erhält eine eigene URL.</p>
+        <h2>Datenbank &amp; Router</h2>
+        <p>Die Ideen kommen aus Supabase; jede gewählte Idee erhält eine eigene URL.</p>
       </article>
       <article>
         <span>04</span>
